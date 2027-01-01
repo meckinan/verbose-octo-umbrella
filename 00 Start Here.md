@@ -6,6 +6,10 @@ reviewed: 2027-01-01
 
 **SSSWING** is the build title for our first-person hookshot roguelike. Build speed, fight while swinging and draft cards that open new routes.
 
+> [!tip] Local playtest
+> [Play B4](Game/Experimental/SSSWING-B4.html) · [Play stable](Game/Stable/SSSWING-Stable.html) · [[Experimental Builds|Test notes and feedback]]
+> Press **F2** in B4 to tune anchors and replay the same map.
+
 > [!important] Current focus · Validate the existing build
 > Play through the first boss and its reward gates. Check that a missed landing, a hit and a forced dive leave movement controllable. Record the build and result in [[Testing Log]].
 >

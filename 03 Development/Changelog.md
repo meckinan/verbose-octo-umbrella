@@ -4,6 +4,14 @@ reviewed: 2027-01-01
 
 # Changelog
 
+## 2027-01-01 — B4 anchor experiment
+
+[Standalone B4 build](../Game/B4/index.html) · Baseline unchanged. F2 opens the tuning panel. Apply & replay restarts the stage with the same layout seed. Later stages retain upgrades and refill health. Reload to restore defaults.
+
+Remove 15% of all anchors from the scattered pool while protecting recovery points and guide routes. Designate 10% of survivors as gold across elevations, lateral routes and formations. Rotating gold rings, cable pulses and an eight-second recharge signal availability. Aim bias is 0.75 degrees within four degrees. Standard swing and release rewards are 60% and 75% of baseline. Charged rewards are 175% and 250%, with 125% momentum gain. Releases after at least 0.22 seconds spend the charge. Extra hazards and penalties remain deferred.
+
+See [[Testing Log#B4 anchor experiment]] and [[Idea Bank#IDEA-009]]. Await owner feedback before adopting.
+
 ## 2027-01-01 · Speed milestones
 
 Build `951222a` · [[Playtest History#Speedometer review|Owner review]] · [[Bugs and Issues#BAL-001|Deferred pacing issue]]

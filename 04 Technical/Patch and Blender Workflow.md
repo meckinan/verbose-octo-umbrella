@@ -1,5 +1,7 @@
 # Patch and Blender Workflow
 
+Deferred comparisons across effects, modeling and testing tools are in [[Future Patch.gg Tool Testing]].
+
 Record only what has been tried. Engine and project facts belong in [[Technical Architecture]].
 
 ## Working rules

@@ -18,5 +18,8 @@ Outcome: Accepted, Modified or Discarded.
 | 2027-01-01 | OpenAI Codex, exact model unrecorded | Static source review, specification reconciliation, system notes, catalogs and vault organization | Active documentation and historical filing | Applied locally | Owner approved organization and requested isolation of historical material | Project owner directed |
 | 2027-01-01 | OpenAI Codex | Implemented and tested speedometer units, milestones, progress, banners and record formatting. Updated documentation. | Game/ssswing (2).html and related notes | Owner confirmed display, pacing deferred | Owner requested design and pacing | Owner directed |
 | 2027-01-01 | OpenAI Codex | Organized speedometer QA, balance observation and exploratory design discussion | Testing Log, Playtest History, Bugs and Issues, Idea Bank and linked notes | Documentation only | Owner supplied playtest and directed deferral | Owner directed |
+| 2027-01-01 | OpenAI Codex | Reviewed anchor placement and drafted deferred tool comparisons | [[Future Patch.gg Tool Testing]] | Documentation only | Owner requested deferral and comparisons | Owner directed |
+| 2027-01-01 | OpenAI Codex | Organized local build copies and playtest dashboard | [[Experimental Builds]] and workflow notes | No gameplay edits | Owner approved organization | Owner directed |
+| 2027-01-01 | OpenAI Codex | B4 procedural placement, hook rewards, effects, tuning panel and simulation checks | Game/B4/index.html and [[Testing Log]] | Experimental | Owner approved B4 trial | Owner directed |
 
 Confirm earlier tool names, dates, operators, audio and visual contributions before final disclosure. See [[Task Board#Needs from you]] and [[Asset and License Register]].

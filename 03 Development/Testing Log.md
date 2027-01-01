@@ -1,5 +1,11 @@
 # Testing Log
 
+## B4 anchor experiment
+
+2027-01-01 · Codex · Game/B4/index.html · SHA-256 prefix F2D3E179AEFC. Node simulations across stages 1–9 with seeds 98, 315 and 7301 met rounded density and gold counts. All 77,474 previously covered ground samples retained a nearby point within 105 m. This checks proximity only. Aim preference, clean release reward ratio, short attachment and eight-second recharge passed. Seed 98 with damage immunity and repeated inputs reached warp at 56.88 s with 72 connections, four charged.
+
+Patch CLI check failed to start Chrome and Edge in the sandbox. Local preview timed out. Browser rendering, performance, F2 interaction, visibility at speed and route choices await live play. Compare 85% and 100% density on one seed. See [[Changelog#2027-01-01 — B4 anchor experiment]].
+
 Only results recorded here count as verified. Log failures in [[Bugs and Issues]].
 
 | Date | Build or commit | Tester | What was tested | Result | Follow-up |

@@ -6,6 +6,13 @@
 3. Install any plugins yourself and create your own access keys. Plugin files are not shared.
 4. Read [[00 Start Here]].
 
+## Local builds
+
+1. Discuss the change and get owner approval before implementation. Save each experiment as a standalone HTML file in Game/Experimental with a unique name such as SSSWING-B4.html. Provide a direct local link and update [[Experimental Builds]].
+2. Verify the copy and record checks in [[Testing Log]]. Keep player feedback separate in [[Playtest History]]. Record whether the owner wants revisions, approval or rejection.
+3. Only after explicit promotion approval, preserve the previous stable HTML under Game/Previous Builds with a dated version name. Verify the backup, replace Game/Stable/SSSWING-Stable.html with the approved build and verify the result. Update the dashboard and [[Changelog]].
+4. Keep rejected experiments separate from stable releases. Mark them archived on the dashboard. Ask before moving existing files or committing, pushing or publishing.
+
 ## Git
 - Work on `main` with small commits. Use a short branch for risky experiments.
 - Pull before starting; commit and push when stopping.

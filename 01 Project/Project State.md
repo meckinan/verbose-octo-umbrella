@@ -19,6 +19,8 @@ The owner confirms the playtest revisions through 17 are already in the supplied
 
 ## Handoff
 
+**B4 is awaiting playtest.** Open [[Experimental Builds]] for the local files and the comparison checklist. The stable build still uses the original anchors.
+
 The local build now includes the milestone speedometer. The owner confirmed the display worked and reached FTL in Level 1 in under two minutes. Balancing is deferred under [[Bugs and Issues#BAL-001]]. Multi-resolution checks and typical-run timing remain open. See [[UI and HUD#Speedometer]]. See [[Task Board]] for ownership and [[Open Design Questions]] for choices. Keep the existing visual feel during validation. The build already includes music, enemy decks and rarity weights.
 
 [[00 Start Here]] · [[Development Roadmap]] · [[Game Design Document]]
