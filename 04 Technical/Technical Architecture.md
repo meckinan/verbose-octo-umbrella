@@ -8,7 +8,7 @@ reviewed: 2027-01-01
 
 | Item | Source inspection · 2027-01-01 |
 |---|---|
-| File | [ssswing (2).html](<../Game/ssswing (2).html>) |
+| File | [SSSWING-Stable.html](../Game/Stable/SSSWING-Stable.html) |
 | SHA-256 | `5D1AB132116B98A2FEAC6A485EBA366C919BF67E0CFE2921B11B6C2255297DC2` |
 | Entry | Inline module imports `game/src/main.js` through the document import map |
 | Bundle | 40 first-party JavaScript modules and two Three.js modules encoded as base64 data URLs |

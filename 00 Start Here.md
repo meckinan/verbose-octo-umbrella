@@ -13,7 +13,7 @@ reviewed: 2027-01-01
 > [!important] Current focus · Validate the existing build
 > Play through the first boss and its reward gates. Check that a missed landing, a hit and a forced dive leave movement controllable. Record the build and result in [[Testing Log]].
 >
-> Local build · [ssswing (2).html](<Game/ssswing (2).html>) · [[Controls and Input]] · [[Technical Architecture]]
+> [Stable build](Game/Stable/SSSWING-Stable.html) · [[Controls and Input]] · [[Technical Architecture]]
 
 ## Today
 

@@ -25,6 +25,6 @@ Can you spot a gold anchor one swing ahead and choose a different route without 
 
 ## Build history
 
-The stable copy contains the milestone speedometer and original anchors. The original files remain at `Game/ssswing (2).html` and `Game/B4/index.html`. No stable release has been superseded yet. Keep rollback copies in `Game/Previous Builds` after the first approved promotion.
+Stable contains the milestone speedometer and original anchors. B4 remains experimental. No stable release has been superseded yet.
 
 [[Development Workflow#Local builds]] · [[Changelog]] · [[00 Start Here]]

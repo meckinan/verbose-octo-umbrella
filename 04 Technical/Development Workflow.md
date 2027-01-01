@@ -7,6 +7,8 @@
 4. Read [[00 Start Here]].
 
 ## Local builds
+Keep one copy of each build. Use `Game/Stable/` for the approved version, `Game/Experimental/` for trials and `Game/Previous Builds/` for superseded stable versions. Link directly to these files from the vault.
+
 
 1. Discuss the change and get owner approval before implementation. Save each experiment as a standalone HTML file in Game/Experimental with a unique name such as SSSWING-B4.html. Provide a direct local link and update [[Experimental Builds]].
 2. Verify the copy and record checks in [[Testing Log]]. Keep player feedback separate in [[Playtest History]]. Record whether the owner wants revisions, approval or rejection.
