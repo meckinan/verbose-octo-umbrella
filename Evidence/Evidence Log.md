@@ -1,0 +1,12 @@
+# Evidence Log
+
+Organizers may ask for proof of when the game was made. Git history is the main record; this covers what it does not show.
+Save small screenshots in this folder as `YYYY-MM-DD description`. Keep builds and large videos out of Git and note where they are stored.
+
+| Date | What it shows | File or location |
+|---|---|---|
+| 2027-01-01 | Knowledge base created | Git history, once committed |
+| 2027-01-01 | Local HTML observed during source review, SHA-256 212591FB38FA9E0C56DD66398660EE064E4B4687C788FCBED9CDB5B621E7E70D | Game/ssswing (2).html · [[Technical Architecture]] |
+| 2027-01-01 | Milestone speedometer · SHA-256 5D1AB132116B98A2FEAC6A485EBA366C919BF67E0CFE2921B11B6C2255297DC2 | Game/ssswing (2).html · [[Testing Log]] |
+
+The fingerprint identifies the observed bytes. Original creation dates and earlier test dates remain unverified.

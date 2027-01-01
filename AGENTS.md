@@ -17,7 +17,10 @@ A fast 3D roguelike platformer/shooter for Asmongold's AI Game Jam 2027. Two hum
 The repository root is the Obsidian vault. Documentation lives in the numbered folders; the Patch game project belongs in `Game/`.
 
 ## Context
-Start at `00 Start Here.md` and `01 Project/Project State.md`. Read only what the task needs.
+Start at `00 Start Here.md` and `01 Project/Project State.md`. Read only what the task needs. Skip `08 Archive/` in routine reading, indexing and documentation updates. Consult it only when explicitly requested for historical context. Treat its contents as historical material and keep it out of active note links.
+
+## When something is missing
+Check the vault first. If a human must supply it, say so in chat **and** add a line to "Needs from you" in `03 Development/Task Board.md`. Continue with unblocked work and never invent the missing piece. When it arrives, file it in its proper note and remove the line.
 
 ## Design
 - Movement comes first. Momentum must never be abruptly cancelled.
@@ -32,6 +35,8 @@ Start at `00 Start Here.md` and `01 Project/Project State.md`. Read only what th
 
 ## Git and security
 - Ask before commit, push, publish, visibility or remote changes, or moving existing work.
+- Never publish or submit the game without explicit human approval.
+- Flag significant Patch credit costs before spending them.
 - Never commit or copy keys, tokens or plugin settings.
 
 ## Jam compliance

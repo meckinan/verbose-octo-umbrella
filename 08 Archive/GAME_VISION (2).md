@@ -1,3 +1,7 @@
+---
+status: archived
+---
+
 # Game Vision
 
 A fast 3D roguelike platformer and shooter built around a hookshot. You swing, shoot and build speed with no limit, collecting upgrade cards along the way. Good movement is always rewarded, and nothing ever stops you dead.

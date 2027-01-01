@@ -1,26 +1,36 @@
-# Start Here
+---
+reviewed: 2027-01-01
+---
 
-**Project:** Untitled (working title TBD), an entry for Asmongold's AI Game Jam 2027.
-**Game:** fast 3D roguelike platformer/shooter built on hookshot traversal, momentum and cards.
-**Milestone:** M0, infrastructure and environment.
-**Deadline:** January 28, 2027, 11:59 PM Central.
+# SSSWING · Start Here
 
-## Immediate priorities
-1. Commit and push the knowledge base without plugin files ([[Development Workflow]]).
-2. Add the complete original game specification ([[Game Design Document]]).
-3. Inspect the Patch project and confirm it can export a jam-eligible build ([[Technical Architecture]]).
+**SSSWING** is the build title for our first-person hookshot roguelike. Build speed, fight while swinging and draft cards that open new routes.
 
-## Blockers and open decisions
-See [[Project State]].
+> [!important] Current focus · Validate the existing build
+> Play through the first boss and its reward gates. Check that a missed landing, a hit and a forced dive leave movement controllable. Record the build and result in [[Testing Log]].
+>
+> Local build · [ssswing (2).html](<Game/ssswing (2).html>) · [[Controls and Input]] · [[Technical Architecture]]
 
-## Documents
-- [[Project Vision]] · [[Game Design Document]] · [[Decision Log]]
-- [[Project State]] · [[Development Roadmap]] · [[Task Board]]
-- [[Bugs and Issues]] · [[Development Journal]]
-- [[Technical Architecture]] · [[Development Workflow]]
-- [[Art Direction]] · [[Asset and License Register]]
-- [[Idea Bank]]
-- [[Jam Rules and Requirements]] · [[AI Usage Register]] · [[Submission Checklist]]
+## Today
 
-## Resuming work
-Read `AGENTS.md`, then [[Project State]], then only what the task needs.
+- [[Project State]] · [[Task Board#Needs from you|Human input]] · [[Task Board#Ready|Ready tasks]] · [[Development Roadmap]]
+- **Latest change** · [[UI and HUD#Speedometer|Speed milestones]] from KM/H to FTL. Owner confirmed the display and reached FTL in Level 1 in under two minutes. [[Bugs and Issues#BAL-001|Balancing deferred]] · [[Changelog]] · [[Playtest History#Speedometer review|Review]]
+- **Release question** · The run cycles after the Dealer. Check the ending and duration against [[Jam Rules and Requirements]] before submission. See [[Bugs and Issues]].
+- **Jam deadline on file** · January 28, 2027 at 11:59 PM Central. [[Submission Checklist]]
+
+## Find a system
+
+| Area | Notes |
+|---|---|
+| Design | [[Project Vision]] · [[Game Design Document]] · [[Decision Log]] |
+| Traversal | [[Movement System]] · [[Hookshot System]] · [[Speed and Momentum]] · [[Level Design]] |
+| Combat | [[Combat and Weapons]] · [[Player Health and Damage]] · [[Enemy System]] · [[Enemy Catalogue]] · [[Boss Encounters]] |
+| Runs | [[Run Structure and Progression]] · [[Card System]] · [[Card Catalogue]] |
+| Presentation | [[Art Direction]] · [[Visual Effects]] · [[UI and HUD]] · [[Audio and Music]] |
+| Engineering | [[Source Code Map]] · [[Gameplay Configuration]] · [[Development Workflow]] · [[Patch and Blender Workflow]] |
+| Design review | [[Open Design Questions]] · [[Idea Bank]] · [[References]] |
+| Records | [[Development Journal]] · [[Evidence Log]] · [[Asset and License Register]] · [[AI Usage Register]] |
+
+## Resume work
+
+Read `AGENTS.md` and [[Project State]], then follow the links relevant to your task. Use [[Game Design Document]] for intent, [[Source Code Map]] for implementation and [[Testing Log]] for evidence. Record decisions and reasons in [[Decision Log]], reproduction steps in [[Bugs and Issues]] and work that needs a person in [[Task Board#Needs from you]].
