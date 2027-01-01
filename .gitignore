@@ -1,0 +1,12 @@
+# Plugin files can hold access keys - never commit
+.obsidian/plugins/
+.obsidian/workspace*.json
+.trash/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+.env
